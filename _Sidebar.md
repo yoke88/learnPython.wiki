@@ -1,3 +1,3 @@
 [[my home|home]]
 
-[[my second page |secondpage]
+[[my second page |secondpage]]
