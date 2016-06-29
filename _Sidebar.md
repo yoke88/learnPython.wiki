@@ -1,1 +1,1 @@
-![home]
+[[my home|home]]
